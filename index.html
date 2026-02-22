@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>yoyo原味定制</title>
+  <link rel="icon" href="2ea6694c3bfb549763db07233f8ece34.jpg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css">
+  <!-- 引入图标库 -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+  <!-- 分享按钮 -->
+  <button class="share-button" id="shareButton">
+    <i class="fas fa-share-alt"></i>
+  </button>
+
+  <!-- 分享弹窗 -->
+  <div class="share-modal" id="shareModal">
+    <div class="share-modal-content">
+      <span class="share-close" id="shareClose">&times;</span>
+      <img src="yoyoyw_qrcode.png" alt="二维码" class="qrcode-img">
+      <button class="copy-link-btn" id="copyLinkBtn">复制网页</button>
+    </div>
+  </div>
+
+  <!-- 顶部背景区域 -->
+  <div class="hero-background" id="heroBackground"
+    style="background-image: url('b4c56196b273b0e9419f4d662c7f4356.jpg'); background-size: cover; background-position: center;">
+    <div class="hero-overlay"></div>
+  </div>
+
+  <!-- 主容器 -->
+  <div class="container">
+    <!-- 头像区域 -->
+    <div class="avatar-container">
+      <div class="avatar" id="avatar">
+        <!-- 头像图片 -->
+        <img src="2ea6694c3bfb549763db07233f8ece34.jpg" alt="头像" class="avatar-img">
+      </div>
+    </div>
+
+    <!-- 用户信息 -->
+    <div class="profile-section">
+      <h1 class="username" id="username">yoyo</h1>
+      <p class="bio" id="bio">168/50御姐模特兼职原味
+      </p>
+      <p class="bio" id="bio">出各种内衣裤袜零食圣水可定制照片视频<br>37码/不露脸/不漏点/不线下/拒口嗨/门槛30r
+      </p>
+      <p class="bio" id="bio">消费可抵可视频验证
+      </p>
+      <p class="bio" id="bio">带口令加qq 3784300259
+      </p>
+    </div>
+
+    <!-- 社交/链接按钮区域 -->
+    <div class="links-section">
+      <a href="https://x.com/yoyo19990777" class="link-button" id="link1">
+        <i class="fab fa-twitter"></i>
+        <span>Twitter</span>
+      </a>
+      <a href="https://t.me/yoyoyuanwei1314" class="link-button" id="link2">
+        <i class="fab fa-telegram"></i>
+        <span>Telegram(频道)</span>
+      </a>
+      <a href="https://t.me/yoyo1999777" class="link-button" id="link3">
+        <i class="fab fa-telegram"></i>
+        <span>Telegram(私聊)</span>
+      </a>
+      <a href="https://www.douyin.com/user/MS4wLjABAAAAR3-VBPYYuRoTrsPreb1ZE1UMnU4L3al8xxjoUXJDvSi3Hw_bCnd-j_jatHQZsTIk?from_tab_name=main"
+        class="link-button" id="link4">
+        <i class="fab fa-tiktok"></i>
+        <span>抖音</span>
+      </a>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+      <p>&copy; 2026 yoyo. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <!-- 背景动画Canvas -->
+  <canvas id="bgCanvas"></canvas>
+
+  <!-- 返回顶部按钮 -->
+  <button class="back-to-top" id="backToTop">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
